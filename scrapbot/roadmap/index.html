@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Roadmap for Scrapbot, the arena game by Foggy Forge: what's in testing now, what's coming next and what's planned for later.">
+    <title>Scrapbot Roadmap | Foggy Forge</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #1a1a2e;
+            --secondary-color: #16213e;
+            --highlight-color: #e94560;
+            --text-color: #eee;
+            --text-muted: #aaa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--text-color);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 2rem;
+            text-align: center;
+            background: rgba(0, 0, 0, 0.2);
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--highlight-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .logo a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .tagline {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        main {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin: 1rem 0 0.25rem;
+        }
+
+        .intro {
+            color: var(--text-muted);
+            margin-bottom: 2rem;
+        }
+
+        .phase {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 1.5rem 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .phase h2 {
+            color: var(--highlight-color);
+            font-size: 1.3rem;
+            margin-bottom: 0.25rem;
+        }
+
+        .phase .status {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .phase h3 {
+            font-size: 1.05rem;
+            margin: 1rem 0 0.25rem;
+        }
+
+        p, li {
+            color: var(--text-muted);
+            margin-bottom: 0.75rem;
+        }
+
+        ul {
+            padding-left: 1.5rem;
+        }
+
+        a {
+            color: var(--highlight-color);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(0, 0, 0, 0.3);
+            color: var(--text-muted);
+        }
+
+        footer a {
+            color: var(--highlight-color);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .logo {
+                font-size: 2rem;
+            }
+
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            .phase {
+                padding: 1.25rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo"><a href="/"><span aria-hidden="true">🔧</span> Foggy Forge</a></div>
+        <p class="tagline">Crafting Digital Solutions</p>
+    </header>
+
+    <main>
+        <h1>Scrapbot Roadmap</h1>
+        <p class="intro">Scrapbot is a fast arena game about a scrappy little bot that keeps getting better. Here's where the game is now and where it's heading. Plans can change as we learn from testers, so nothing here comes with a date.</p>
+
+        <section class="phase">
+            <h2>Now in testing</h2>
+            <p class="status">Closed test on Google Play, version 0.1.1</p>
+            <p>A small group of testers is playing the current build on Android before the public release. This version adds an Options menu so you can set up the screen the way you like:</p>
+            <ul>
+                <li>hide HUD elements you don't need while you play;</li>
+                <li>choose the size of the HUD;</li>
+                <li>choose the size of the steering pad.</li>
+            </ul>
+        </section>
+
+        <section class="phase">
+            <h2>Coming next</h2>
+            <p class="status">What we're working on after the test wraps up</p>
+
+            <h3>The map ladder</h3>
+            <p>The arena you play today becomes the "Classic" map, and it's just the first rung. New map styles unlock in order, each one harder than the last, so there's always a tougher arena waiting once you've mastered the current one.</p>
+
+            <h3>A deeper leveling system</h3>
+            <p>Leveling up will go further and ask more of you. Expect more to work toward and a steeper climb the higher you get.</p>
+
+            <h3>App Store release</h3>
+            <p>Once Scrapbot has launched on Android, we'll bring it to iPhone and iPad through the App Store.</p>
+        </section>
+
+        <section class="phase">
+            <h2>Later</h2>
+            <p class="status">Ideas we want to get to once the above has shipped</p>
+            <ul>
+                <li><strong>Left-handed controls</strong>: swap the steering pad and buttons to the other side of the screen.</li>
+                <li><strong>Online leaderboards</strong>: compare your best runs with other players.</li>
+                <li><strong>A stats screen</strong>: see how you've played over time, from total bolts to your longest survival.</li>
+            </ul>
+        </section>
+
+        <p>Have a suggestion, or found a bug while testing? Let us know at <a href="mailto:foggyforgedev@gmail.com">foggyforgedev@gmail.com</a>. You can also read the <a href="/scrapbot/privacy/">Scrapbot privacy policy</a>.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Foggy Forge. All rights reserved.</p>
+        <p><a href="/">Back to Foggy Forge</a></p>
+    </footer>
+</body>
+</html>
